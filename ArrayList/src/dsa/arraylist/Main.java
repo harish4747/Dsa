@@ -7,6 +7,7 @@ public class Main {
 
     public static void main(String[] args) {
 
+        IO.println("Hello World");
         DynamicArray<Integer> list = new DynamicArray<>(3);
 
         // 1. Add elements
